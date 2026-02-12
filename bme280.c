@@ -163,7 +163,7 @@ int main(void) {
 
     shm = init_shared_memory_blocking();
     if (!shm) {
-        fprintf(stderr, "❌ Error inicializando memoria compartida\n");
+        fprintf(stderr, "Error initializing shared memory\n");
         return 1;
     }
 
