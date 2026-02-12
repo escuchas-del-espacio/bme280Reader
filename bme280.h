@@ -2,7 +2,7 @@
 #define __BME280_H
 
 /* edit device DEV_ID, DEV_PATH and LOCAL_HASL as needed */
-#define DEV_ID 0x76
+#define DEV_ID 0x77
 #define DEV_PATH "/dev/i2c-1"
 #define LOCAL_HASL 25.0 /* local height above sea level  m */
 
