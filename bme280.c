@@ -153,8 +153,13 @@ void handle_sigint(int sig) {
     exit(0);
 }
 
-int main(void) {
-    init_log("/home/manu/bme280/c-bme280-pi/log.txt");
+int main(int argc, char *argv[]) {
+    if (argc < 2) {
+        printf("Must be one arguments\n");
+        return 1;
+    }
+
+    init_log(argv[1]);
     signal(SIGINT, handle_sigint);
 
     uint8_t dataBlock[8];
