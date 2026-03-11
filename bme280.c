@@ -240,7 +240,7 @@ int main(int argc, char *argv[]) {
 
         /* calculate and print compensated values */
         station_temp = BME280_compensate_T_double(temp_int);
-        station_press = BME280_compensate_P_double(press_int) / 100.0;
+        station_press = BME280_compensate_P_double(press_int);
         station_rh = BME280_compensate_H_double(hum_int);
 
         update_sensor_data_blocking(shm, station_temp, station_press, station_rh);
