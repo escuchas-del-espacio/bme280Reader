@@ -27,3 +27,5 @@ oversampling x 1 and filter off. Data can be streamed with a
 measurement time down to 10 ms, with these settings, if needed.
 
 Forced mode allows the sensor to sleep between readings.
+
+Code url: https://github.com/davebm1/c-bme280-pi
